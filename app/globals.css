@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  /* background-color: #0c1317; */ /* Padam baris ini */
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Tambah kod background image di sini: */
+  background-image: url("/background.jpg");
+  background-size: cover; /* Biar imej penuh skrin */
+  background-position: center; /* Imej letak tengah */
+  background-repeat: no-repeat; /* Imej jangan ulang-ulang */
+  background-attachment: fixed; /* Imej tak gerak bila scroll */
+}
